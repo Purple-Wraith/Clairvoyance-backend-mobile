@@ -187352,10 +187352,10 @@
     "ml": "-278",
     "decOdds": 1.36,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783432857,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 23,
+    "aScore": 30,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: ALA -8.5 \u2014 ADJUSTED LINE (69.0% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted ALA -15.5 to ALA -8.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 74.1%; the 7-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -187373,7 +187373,8 @@
     },
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795926096271
   },
   {
     "id": "2026-11-28_ALA_AUB_CFB_ALAML",
@@ -187388,16 +187389,17 @@
     "ml": -585,
     "decOdds": 1.170940170940171,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783432422,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 23,
+    "aScore": 30,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: ALA ML \u2014 OPTIMAL (85.4% win prob, EV -0.0%)\nMODEL: Projected margin -23.0 (ALA), total 52.3, from an exact normal distribution (not a simulation).\nWHY: ALA ML \u00b7 OPTIMAL \u00b7 85.4% \u00b7 EV -0.0% FPI has ALA at +24.2 (#5 nationally) and AUB at +9.8 (#33) \u2014 a 14.4-point model gap, a significant edge. ALA is home \u2014 this model uses a team-specific 3.54-point home-field edge here (vs the 2.2-pt default), derived from ALA's own actual home-vs-away scoring margin split this season, not a flat league-wide assumption. Strength of schedule: ALA ranks #18 nationally, AUB #13 \u2014 comparable schedule difficulty so far. Overall efficiency (0-100 scale, ~50 = average): ALA 87.8, AUB 68.4. Elo (built from this season's own final scores, separate from FPI): ALA 1687 (12 games played), AUB 1564 (12) \u2014 currently weighted 12% into the win probability, ramping toward the Model tab's configured Elo weight as both teams accumulate more results. Bayesian W-L: ALA 9-2, AUB 7-4. Turnover margin: ALA +0, AUB +5 on the season \u2014 a real disparity that tends to swing close games. Season TD production: ALA 26 passing / 21 rushing, AUB 22 passing / 16 rushing (season totals, not per-game rates) \u2014 ALA has scored more often through the air and on the ground so far.",
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795926096272
   },
   {
     "id": "2026-11-28_ALA_AUB_CFB_OVER44.5",
@@ -187412,10 +187414,10 @@
     "ml": "-264",
     "decOdds": 1.378,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783432001,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 23,
+    "aScore": 30,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 44.5 \u2014 ADJUSTED LINE (68.1% estimated win prob at this line)\nADJUSTED LINE: moved 5 pts from the posted OVER 49.5 to OVER 44.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 61.7%; the 5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nMODEL: Projected margin -23.0 (ALA), total 52.3, from an exact normal distribution (not a simulation).",
@@ -187431,7 +187433,8 @@
     },
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795926096272
   },
   {
     "id": "2026-11-28_ARIZ_ASU_CFB_ARIZ-0.5",
@@ -187946,10 +187949,10 @@
     "ml": "-264",
     "decOdds": 1.378,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783434562,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 41,
+    "aScore": 17,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 42.5 \u2014 ADJUSTED LINE (68.1% estimated win prob at this line)\nADJUSTED LINE: moved 5 pts from the posted OVER 47.5 to OVER 42.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 62.5%; the 5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nMODEL: Projected margin -16.1 (PITT), total 50.6, from an exact normal distribution (not a simulation).",
@@ -187965,7 +187968,8 @@
     },
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795926096289
   },
   {
     "id": "2026-11-28_CAL_PITT_CFB_PITT-2.5",
@@ -187980,10 +187984,10 @@
     "ml": "-278",
     "decOdds": 1.36,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783435381,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 41,
+    "aScore": 17,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: PITT -2.5 \u2014 ADJUSTED LINE (69.0% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted PITT -9.5 to PITT -2.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 72.1%; the 7-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -188001,7 +188005,8 @@
     },
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795926096290
   },
   {
     "id": "2026-11-28_CAL_PITT_CFB_PITTML",
@@ -188016,16 +188021,17 @@
     "ml": -352,
     "decOdds": 1.2840909090909092,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783434799,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 41,
+    "aScore": 17,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: PITT ML \u2014 OPTIMAL (77.9% win prob, EV -0.0%)\nMODEL: Projected margin -16.1 (PITT), total 50.6, from an exact normal distribution (not a simulation).\nWHY: PITT ML \u00b7 OPTIMAL \u00b7 77.9% \u00b7 EV -0.0% FPI has CAL at -8.9 (#100 nationally) and PITT at +5.3 (#48) \u2014 a 14.2-point model gap, a significant edge. CAL is home \u2014 this model uses a team-specific 6.96-point home-field edge here (vs the 2.2-pt default), derived from CAL's own actual home-vs-away scoring margin split this season, not a flat league-wide assumption. Strength of schedule: CAL ranks #60 nationally, PITT #56 \u2014 comparable schedule difficulty so far. Overall efficiency (0-100 scale, ~50 = average): CAL 36.2, PITT 60.4. Elo (built from this season's own final scores, separate from FPI): CAL 1372 (12 games played), PITT 1513 (12) \u2014 currently weighted 12% into the win probability, ramping toward the Model tab's configured Elo weight as both teams accumulate more results. Bayesian W-L: CAL 3-8, PITT 6-5. Turnover margin: CAL +1, PITT -1 on the season \u2014 roughly a wash. Season TD production: CAL 16 passing / 11 rushing, PITT 22 passing / 14 rushing (season totals, not per-game rates) \u2014 PITT has scored more often through the air and on the ground so far.",
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795926096290
   },
   {
     "id": "2026-11-28_CAR_OTT_NHL_CARML",
@@ -188176,10 +188182,10 @@
     "ml": "-266",
     "decOdds": 1.376,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795875893781,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 108,
+    "aScore": 107,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: IND +9.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted IND +3.5 to IND +9.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 55.8%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -188197,7 +188203,8 @@
     },
     "startMs": 1795914000000,
     "leadMin": 635,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272133
   },
   {
     "id": "2026-11-28_CHI_IND_NBA_UNDER242.5",
@@ -188212,10 +188219,10 @@
     "ml": "-251",
     "decOdds": 1.399,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795875894260,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 108,
+    "aScore": 107,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 242.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted UNDER 234.5 to UNDER 242.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.7%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -188233,7 +188240,8 @@
     },
     "startMs": 1795914000000,
     "leadMin": 635,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272134
   },
   {
     "id": "2026-11-28_CLEM_SC_CFB_CLEM+13.5",
@@ -188489,10 +188497,10 @@
     "ml": "-253",
     "decOdds": 1.395,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795875910458,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 6,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: COL ML \u2014 PREMIUM (76.6% win prob, EV +6.8% \u00b7 MARKET PRICE -253 (EV at market +6.8%) \u00b7 MARKET-BLENDED: model 92.0% \u00b7 no-vig market 68.3% \u2192 76.6% (alpha 0.75))\nMODEL: Projected 2.0\u20135.4 (total 7.5) (OT/SO in 7% of outcomes), from an exact Poisson distribution (not a simulation).\nWHY: Best market: COL ML graded PREMIUM (76.6%, EV +6.8%). GSAx: +3.4 vs +2.8 favors COL. MC 90% / xGF 50% / hv +11.9pp / ST +6.4pp / SQ -0.2pp \u00b7 ML market blend (alpha 0.75): model 92.0% \u00b7 no-vig market 68.3% \u2192 76.6%; Puck line market blend (alpha 0.70): model 79.5% \u00b7 no-vig market 47.6% \u2192 58.4%; O/U market blend (alpha 0.65): model 62.2% \u00b7 no-vig market 49.7% \u2192 54.2%. Full-unit play \u00b7 Also: COL -1.5 (LEAN).",
@@ -188502,7 +188510,8 @@
     "blendAlpha": 0.75,
     "startMs": 1795917600000,
     "leadMin": 695,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795927893408
   },
   {
     "id": "2026-11-28_COL_SJS_NHL_UNDER7.5",
@@ -188517,10 +188526,10 @@
     "ml": "-295",
     "decOdds": 1.339,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795875911256,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 6,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (70.2% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 45.8%; the 1-goal cushion is priced from the historical margin curve for this market (about 70% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -188538,7 +188547,8 @@
     },
     "startMs": 1795917600000,
     "leadMin": 695,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795927893409
   },
   {
     "id": "2026-11-28_CSU_BOIS_CFB_BOISML",
@@ -188652,10 +188662,10 @@
     "ml": "-365",
     "decOdds": 1.274,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795875910213,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 7,
+    "aScore": 4,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (74.0% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 53.5%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -188673,7 +188683,8 @@
     },
     "startMs": 1795914000000,
     "leadMin": 635,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795926096046
   },
   {
     "id": "2026-11-28_DET_NSH_NHL_NSH+1.5",
@@ -189575,10 +189586,10 @@
     "ml": "-251",
     "decOdds": 1.399,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795875896173,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 131,
+    "aScore": 93,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 211.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted OVER 219.5 to OVER 211.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 72.4%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nMODEL: Projected 111.3\u2013119.2 (total 230.5), from an exact normal distribution (not a simulation).",
@@ -189594,7 +189605,8 @@
     },
     "startMs": 1795915800000,
     "leadMin": 665,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272135
   },
   {
     "id": "2026-11-28_HOU_PHI_NBA_PHI+18.5",
@@ -189609,10 +189621,10 @@
     "ml": "-266",
     "decOdds": 1.376,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795875896953,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 131,
+    "aScore": 93,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: PHI +18.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted PHI +12.5 to PHI +18.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 63.3%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nMODEL: Projected 111.3\u2013119.2 (total 230.5), from an exact normal distribution (not a simulation).",
@@ -189628,7 +189640,8 @@
     },
     "startMs": 1795915800000,
     "leadMin": 665,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272135
   },
   {
     "id": "2026-11-28_HV 71_IF Bjorkloven_SHL_UNDER6.5",
@@ -189752,10 +189765,10 @@
     "ml": "-278",
     "decOdds": 1.36,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783431027,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 41,
+    "aScore": 14,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: IU -16.5 \u2014 ADJUSTED LINE (69.0% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted IU -23.5 to IU -16.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 68.4%; the 7-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -189773,7 +189786,8 @@
     },
     "startMs": 1795910400000,
     "leadMin": 2116,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272508
   },
   {
     "id": "2026-11-28_IU_PUR_CFB_IUML",
@@ -189788,16 +189802,17 @@
     "ml": -1217,
     "decOdds": 1.0821692686935087,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783430352,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 41,
+    "aScore": 14,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: IU ML \u2014 LEAN (92.4% win prob, EV +0.0%)\nMODEL: Projected margin -28.2 (IU), total 52.0, from an exact normal distribution (not a simulation).\nWHY: IU ML \u00b7 LEAN \u00b7 92.4% \u00b7 EV +0.0% FPI has IU at +20.8 (#8 nationally) and PUR at -1 (#76) \u2014 a 21.8-point model gap, a significant edge. IU is home \u2014 this model uses a team-specific 6.96-point home-field edge here (vs the 2.2-pt default), derived from IU's own actual home-vs-away scoring margin split this season, not a flat league-wide assumption. Strength of schedule: IU ranks #40 nationally, PUR #16 \u2014 PUR has faced the tougher slate. Overall efficiency (0-100 scale, ~50 = average): IU 80.8, PUR 48.5. Elo (built from this season's own final scores, separate from FPI): IU 1646 (12 games played), PUR 1410 (12) \u2014 currently weighted 12% into the win probability, ramping toward the Model tab's configured Elo weight as both teams accumulate more results. Bayesian W-L: IU 9-2, PUR 3-8. Turnover margin: IU +2, PUR +1 on the season \u2014 roughly a wash. Season TD production: IU 26 passing / 15 rushing, PUR 13 passing / 16 rushing (season totals, not per-game rates) \u2014 IU has scored more often through the air and on the ground so far.",
     "startMs": 1795910400000,
     "leadMin": 2116,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272508
   },
   {
     "id": "2026-11-28_IU_PUR_CFB_OVER45.5",
@@ -189812,10 +189827,10 @@
     "ml": "-268",
     "decOdds": 1.374,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783431234,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 41,
+    "aScore": 14,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 45.5 \u2014 ADJUSTED LINE (68.3% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted OVER 52.5 to OVER 45.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 48.6%; the 7-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -189833,7 +189848,8 @@
     },
     "startMs": 1795910400000,
     "leadMin": 2116,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272508
   },
   {
     "id": "2026-11-28_Ilves_IFK Helsinki_LIIGA_IlvesML",
@@ -190787,10 +190803,10 @@
     "ml": "-266",
     "decOdds": 1.376,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795875895345,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 119,
+    "aScore": 111,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: MIL +17.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted MIL +11.5 to MIL +17.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.5%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -190808,7 +190824,8 @@
     },
     "startMs": 1795914000000,
     "leadMin": 635,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795922350709
   },
   {
     "id": "2026-11-28_MIL_OKC_NBA_OKCML",
@@ -190823,16 +190840,17 @@
     "ml": "-561",
     "decOdds": 1.17825311942959,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795875894855,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 119,
+    "aScore": 111,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OKC ML \u2014 SKIP (75.0% win prob, EV -11.6%)\nMODEL: Projected 117.9\u2013107.1 (total 225.0), from an exact normal distribution (not a simulation).",
     "startMs": 1795914000000,
     "leadMin": 635,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795922350709
   },
   {
     "id": "2026-11-28_MIL_OKC_NBA_UNDER236.5",
@@ -190847,10 +190865,10 @@
     "ml": "-251",
     "decOdds": 1.399,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795875895941,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 119,
+    "aScore": 111,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 236.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted UNDER 228.5 to UNDER 236.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 57.4%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -190868,7 +190886,8 @@
     },
     "startMs": 1795914000000,
     "leadMin": 635,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795922350710
   },
   {
     "id": "2026-11-28_MIZ_OU_CFB_MIZ+4.5",
@@ -191584,10 +191603,10 @@
     "ml": "-268",
     "decOdds": 1.373,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783427792,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 49,
+    "aScore": 47,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OKST +1.5 \u2014 ADJUSTED LINE (68.4% estimated win prob at this line)\nADJUSTED LINE: moved 7.5 pts from the posted OKST -6.0 to OKST +1.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 48.8%; the 7.5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -191605,7 +191624,8 @@
     },
     "startMs": 1795907700000,
     "leadMin": 2071,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272516
   },
   {
     "id": "2026-11-28_OKST_KU_CFB_OKSTML",
@@ -191620,16 +191640,17 @@
     "ml": -267,
     "decOdds": 1.3745318352059925,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783427194,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 49,
+    "aScore": 47,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OKST ML \u2014 PREMIUM (72.7% win prob, EV -0.0%)\nMODEL: Projected margin -5.5 (OKST), total 63.1, from an exact normal distribution (not a simulation).\nWHY: OKST ML \u00b7 PREMIUM \u00b7 72.7% \u00b7 EV -0.0% FPI has OKST at +11.7 (#26 nationally) and KU at +6.6 (#43) \u2014 a 5.1-point model gap, a moderate edge. OKST is home \u2014 this model uses a team-specific 6.49-point home-field edge here (vs the 2.2-pt default), derived from OKST's own actual home-vs-away scoring margin split this season, not a flat league-wide assumption. Strength of schedule: OKST ranks #50 nationally, KU #47 \u2014 comparable schedule difficulty so far. Overall efficiency (0-100 scale, ~50 = average): OKST 73.4, KU 64.3. Elo (built from this season's own final scores, separate from FPI): OKST 1591 (12 games played), KU 1499 (12) \u2014 currently weighted 12% into the win probability, ramping toward the Model tab's configured Elo weight as both teams accumulate more results. Bayesian W-L: OKST 7-4, KU 4-7. Turnover margin: OKST -2, KU +4 on the season \u2014 a real disparity that tends to swing close games. Season TD production: OKST 32 passing / 21 rushing, KU 14 passing / 24 rushing (season totals, not per-game rates) \u2014 OKST has scored more often through the air and on the ground so far.",
     "startMs": 1795907700000,
     "leadMin": 2071,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272516
   },
   {
     "id": "2026-11-28_OKST_KU_CFB_OVER57.5",
@@ -191644,10 +191665,10 @@
     "ml": "-268",
     "decOdds": 1.374,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783427994,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 49,
+    "aScore": 47,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 57.5 \u2014 ADJUSTED LINE (68.3% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted OVER 64.5 to OVER 57.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 46.0%; the 7-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -191665,7 +191686,8 @@
     },
     "startMs": 1795907700000,
     "leadMin": 2071,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272516
   },
   {
     "id": "2026-11-28_ORE_WASH_CFB_ORE-6.5",
@@ -191680,10 +191702,10 @@
     "ml": "-278",
     "decOdds": 1.36,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783433662,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 27,
+    "aScore": 33,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: ORE -6.5 \u2014 ADJUSTED LINE (69.0% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted ORE -13.5 to ORE -6.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 73.0%; the 7-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -191701,7 +191723,8 @@
     },
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795927893694
   },
   {
     "id": "2026-11-28_ORE_WASH_CFB_OREML",
@@ -191716,16 +191739,17 @@
     "ml": -462,
     "decOdds": 1.2164502164502164,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783433089,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 27,
+    "aScore": 33,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: ORE ML \u2014 OPTIMAL (82.2% win prob, EV +0.0%)\nMODEL: Projected margin -20.5 (ORE), total 50.7, from an exact normal distribution (not a simulation).\nWHY: ORE ML \u00b7 OPTIMAL \u00b7 82.2% \u00b7 EV +0.0% FPI has ORE at +21.3 (#7 nationally) and WASH at +7.9 (#39) \u2014 a 13.4-point model gap, a significant edge. ORE is home \u2014 this model uses a team-specific 6.62-point home-field edge here (vs the 2.2-pt default), derived from ORE's own actual home-vs-away scoring margin split this season, not a flat league-wide assumption. Strength of schedule: ORE ranks #17 nationally, WASH #41 \u2014 ORE has faced the tougher slate. Overall efficiency (0-100 scale, ~50 = average): ORE 82.2, WASH 61.9. Elo (built from this season's own final scores, separate from FPI): ORE 1639 (12 games played), WASH 1572 (12) \u2014 currently weighted 12% into the win probability, ramping toward the Model tab's configured Elo weight as both teams accumulate more results. Bayesian W-L: ORE 8-3, WASH 7-4. Turnover margin: ORE -3, WASH +0 on the season \u2014 roughly a wash. Season TD production: ORE 26 passing / 21 rushing, WASH 22 passing / 11 rushing (season totals, not per-game rates) \u2014 ORE has scored more often through the air and on the ground so far.",
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795927893694
   },
   {
     "id": "2026-11-28_ORE_WASH_CFB_UNDER57.5",
@@ -191740,10 +191764,10 @@
     "ml": "-268",
     "decOdds": 1.374,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783433884,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 27,
+    "aScore": 33,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 57.5 \u2014 ADJUSTED LINE (68.3% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted UNDER 50.5 to UNDER 57.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 46.1%; the 7-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -191761,7 +191785,8 @@
     },
     "startMs": 1795912200000,
     "leadMin": 2146,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795927893694
   },
   {
     "hA": "OSU",
@@ -191873,10 +191898,10 @@
     "ml": "-345",
     "decOdds": 1.29,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795875909681,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 2,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (73.0% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.5%; the 1-goal cushion is priced from the historical margin curve for this market (about 73% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -191894,7 +191919,8 @@
     },
     "startMs": 1795912200000,
     "leadMin": 605,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795922350914
   },
   {
     "id": "2026-11-28_PIT_TOR_NHL_TOR+1.5",
@@ -194084,10 +194110,10 @@
     "ml": "-264",
     "decOdds": 1.378,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783429340,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 12,
+    "aScore": 26,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 38.5 \u2014 ADJUSTED LINE (68.1% estimated win prob at this line)\nADJUSTED LINE: moved 5 pts from the posted OVER 43.5 to OVER 38.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 63.1%; the 5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nMODEL: Projected margin -19.1 (TENN), total 46.8, from an exact normal distribution (not a simulation).",
@@ -194103,7 +194129,8 @@
     },
     "startMs": 1795910400000,
     "leadMin": 2116,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272506
   },
   {
     "id": "2026-11-28_VAN_TENN_CFB_TENN-6.5",
@@ -194118,10 +194145,10 @@
     "ml": "-278",
     "decOdds": 1.36,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783430152,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 12,
+    "aScore": 26,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: TENN -6.5 \u2014 ADJUSTED LINE (69.0% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted TENN -13.5 to TENN -6.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 70.5%; the 7-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -194139,7 +194166,8 @@
     },
     "startMs": 1795910400000,
     "leadMin": 2116,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272507
   },
   {
     "id": "2026-11-28_VAN_TENN_CFB_TENNML",
@@ -194154,16 +194182,17 @@
     "ml": -477,
     "decOdds": 1.209643605870021,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783429546,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 12,
+    "aScore": 26,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: TENN ML \u2014 OPTIMAL (82.7% win prob, EV +0.0%)\nMODEL: Projected margin -19.1 (TENN), total 46.8, from an exact normal distribution (not a simulation).\nWHY: TENN ML \u00b7 OPTIMAL \u00b7 82.7% \u00b7 EV +0.0% FPI has VAN at +1.5 (#63 nationally) and TENN at +19 (#12) \u2014 a 17.5-point model gap, a significant edge. VAN is home \u2014 this model uses a team-specific 5.14-point home-field edge here (vs the 2.2-pt default), derived from VAN's own actual home-vs-away scoring margin split this season, not a flat league-wide assumption. Strength of schedule: VAN ranks #14 nationally, TENN #21 \u2014 comparable schedule difficulty so far. Overall efficiency (0-100 scale, ~50 = average): VAN 50.7, TENN 82.8. Elo (built from this season's own final scores, separate from FPI): VAN 1425 (12 games played), TENN 1676 (12) \u2014 currently weighted 12% into the win probability, ramping toward the Model tab's configured Elo weight as both teams accumulate more results. Bayesian W-L: VAN 4-7, TENN 9-2. Turnover margin: VAN -3, TENN +4 on the season \u2014 a real disparity that tends to swing close games. Season TD production: VAN 11 passing / 12 rushing, TENN 12 passing / 26 rushing (season totals, not per-game rates) \u2014 TENN has scored more often through the air and on the ground so far.",
     "startMs": 1795910400000,
     "leadMin": 2116,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795924272507
   },
   {
     "id": "2026-11-28_VGK_MTL_NHL_UNDER7.5",
@@ -194458,10 +194487,10 @@
     "ml": "-264",
     "decOdds": 1.378,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1795783428555,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 20,
+    "aScore": 14,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 41.5 \u2014 ADJUSTED LINE (68.1% estimated win prob at this line)\nADJUSTED LINE: moved 5 pts from the posted OVER 46.5 to OVER 41.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 70.3%; the 5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nMODEL: Projected margin -6.0 (WSU), total 51.7, from an exact normal distribution (not a simulation).",
@@ -194477,7 +194506,8 @@
     },
     "startMs": 1795908600000,
     "leadMin": 2086,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795922351183
   },
   {
     "id": "2026-11-28_WSU_SDSU_CFB_WSU+4.5",
@@ -194492,10 +194522,10 @@
     "ml": "-278",
     "decOdds": 1.36,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1795783428749,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 20,
+    "aScore": 14,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: WSU +4.5 \u2014 ADJUSTED LINE (69.0% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted WSU -2.5 to WSU +4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 63.1%; the 7-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -194513,7 +194543,8 @@
     },
     "startMs": 1795908600000,
     "leadMin": 2086,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1795922351183
   },
   {
     "hA": "WYO",
@@ -210995,7 +211026,7 @@
     "conf": 0.68,
     "ml": "-246",
     "lockedAt": 1795875898168,
-    "outcome": "pending",
+    "outcome": "loss",
     "date": "2026-11-28",
     "sport": "NBA",
     "league": "NBA",
@@ -211033,7 +211064,10 @@
         "AST": 2.6
       }
     },
-    "reasoning": "PICK: Pascal Siakam OVER PTS 22.5 \u2014 OPTIMAL (67% model hit rate)\nMODEL: projection 24.58 PTS (season average 22.9, last-5 form 24.2, opponent adjustment +1.7) vs the 22.5 line, spread \u03c3 4.84, from an exact normal distribution (not a simulation).\nWHY: Pascal Siakam averages 22.9 ppg across 17 games this season. Opp CHI DRtg 119.4 vs a 114.3 league average computed from every currently-loaded team, a 4% boost folded into the projection. Game pace 101.0 (+1.2%), IND offense 110.8 vs a 114.3 league average. No head-to-head history vs CHI this season or historically is factored in yet \u2014 likelihood is directional (modeled variance assumption), not a market-calibrated probability.\nPRICE: the line is the player's own season average rounded to a half point (about where a book would post it) and the price is derived from the model's probability -- no sportsbook prop line or price is captured, so no edge or EV is claimed."
+    "reasoning": "PICK: Pascal Siakam OVER PTS 22.5 \u2014 OPTIMAL (67% model hit rate)\nMODEL: projection 24.58 PTS (season average 22.9, last-5 form 24.2, opponent adjustment +1.7) vs the 22.5 line, spread \u03c3 4.84, from an exact normal distribution (not a simulation).\nWHY: Pascal Siakam averages 22.9 ppg across 17 games this season. Opp CHI DRtg 119.4 vs a 114.3 league average computed from every currently-loaded team, a 4% boost folded into the projection. Game pace 101.0 (+1.2%), IND offense 110.8 vs a 114.3 league average. No head-to-head history vs CHI this season or historically is factored in yet \u2014 likelihood is directional (modeled variance assumption), not a market-calibrated probability.\nPRICE: the line is the player's own season average rounded to a half point (about where a book would post it) and the price is derived from the model's probability -- no sportsbook prop line or price is captured, so no edge or EV is claimed.",
+    "settledAt": 1795924273579,
+    "playerResult": 14,
+    "playerMin": 30
   },
   {
     "hA": "SA",
