@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 12:12 UTC",
+  "generated_at": "2026-12-04 18:20 UTC",
   "season": "2026-2027",
   "teams": {
     "hdqQJQgc": {
@@ -3657,7 +3657,9 @@
           "bet365.us"
         ],
         "at": "2026-12-04T12:12:19Z"
-      }
+      },
+      "carried": true,
+      "lastSeen": "2026-12-04T12:12Z"
     },
     {
       "id": "zLxGFCXg",
@@ -3776,7 +3778,9 @@
           "bet365.us"
         ],
         "at": "2026-12-04T12:12:25Z"
-      }
+      },
+      "carried": true,
+      "lastSeen": "2026-12-04T12:12Z"
     },
     {
       "id": "WOmxNfuK",
@@ -3895,7 +3899,9 @@
           "bet365.us"
         ],
         "at": "2026-12-04T12:12:30Z"
-      }
+      },
+      "carried": true,
+      "lastSeen": "2026-12-04T12:12Z"
     },
     {
       "id": "SfZ7HY2s",
@@ -3907,7 +3913,7 @@
       "state": "pre",
       "homeScore": null,
       "awayScore": null,
-      "ou": 5.5,
+      "ou": null,
       "odds": {
         "ml": {
           "home": 1.33,
@@ -4006,7 +4012,9 @@
           "bet365.us"
         ],
         "at": "2026-12-04T12:12:35Z"
-      }
+      },
+      "carried": true,
+      "lastSeen": "2026-12-04T16:54Z"
     },
     {
       "id": "6odjaimD",
@@ -4018,7 +4026,7 @@
       "state": "pre",
       "homeScore": null,
       "awayScore": null,
-      "ou": 5.5,
+      "ou": null,
       "odds": {
         "ml": {
           "home": 1.46,
@@ -4125,7 +4133,9 @@
           "bet365.us"
         ],
         "at": "2026-12-04T12:12:41Z"
-      }
+      },
+      "carried": true,
+      "lastSeen": "2026-12-04T16:54Z"
     },
     {
       "id": "rotODj26",
@@ -4243,7 +4253,7 @@
           "Fanatics",
           "bet365.us"
         ],
-        "at": "2026-12-04T12:12:46Z"
+        "at": "2026-12-04T18:21:10Z"
       }
     },
     {
@@ -4362,7 +4372,7 @@
           "Fanatics",
           "bet365.us"
         ],
-        "at": "2026-12-04T12:12:52Z"
+        "at": "2026-12-04T18:21:25Z"
       }
     },
     {
@@ -4529,7 +4539,7 @@
           "Fanatics",
           "bet365.us"
         ],
-        "at": "2026-12-04T12:13:42Z"
+        "at": "2026-12-04T18:22:29Z"
       }
     },
     {
@@ -4587,6 +4597,66 @@
       "homeName": "Assat",
       "away": "ljjApDE3",
       "awayName": "KooKoo",
+      "state": "pre",
+      "homeScore": null,
+      "awayScore": null,
+      "ou": null
+    },
+    {
+      "id": "EVwGKbFj",
+      "date": "2026-12-09T16:30Z",
+      "home": "fuhTCfLp",
+      "homeName": "Jokerit",
+      "away": "fPJxL2x2",
+      "awayName": "Karpat",
+      "state": "pre",
+      "homeScore": null,
+      "awayScore": null,
+      "ou": null
+    },
+    {
+      "id": "txW1r27c",
+      "date": "2026-12-09T16:30Z",
+      "home": "vmuCbWr3",
+      "homeName": "Jukurit",
+      "away": "Ige43GcN",
+      "awayName": "IFK Helsinki",
+      "state": "pre",
+      "homeScore": null,
+      "awayScore": null,
+      "ou": null
+    },
+    {
+      "id": "MFXHvK6M",
+      "date": "2026-12-09T16:30Z",
+      "home": "tMuMK6vi",
+      "homeName": "KalPa",
+      "away": "Wd5rVrgM",
+      "awayName": "TPS Turku",
+      "state": "pre",
+      "homeScore": null,
+      "awayScore": null,
+      "ou": null
+    },
+    {
+      "id": "EkU9ttxA",
+      "date": "2026-12-09T16:30Z",
+      "home": "IVYOkYeB",
+      "homeName": "Kiekko-Espoo",
+      "away": "zV5a4drH",
+      "awayName": "Hameenlinna",
+      "state": "pre",
+      "homeScore": null,
+      "awayScore": null,
+      "ou": null
+    },
+    {
+      "id": "jVNmZcUq",
+      "date": "2026-12-09T16:30Z",
+      "home": "nJrUIp93",
+      "homeName": "Pelicans",
+      "away": "Oh5uGzDT",
+      "awayName": "Ilves",
       "state": "pre",
       "homeScore": null,
       "awayScore": null,
