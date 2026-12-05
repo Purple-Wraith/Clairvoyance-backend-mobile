@@ -207622,14 +207622,14 @@
     "betOn": "Ajoie +1.5",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 6,
+    "hScore": 1,
     "league": "NLA",
     "source": "manual",
     "betType": "SPREAD",
     "decOdds": 1.43,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1796496300000,
     "winProb": 0.6781657379063784,
     "lockedAt": 1796382562894,
@@ -207639,7 +207639,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.6495,
-    "priceSource": "market"
+    "priceSource": "market",
+    "settledAt": 1796506920877
   },
   {
     "hA": "Ajoie",
@@ -207650,8 +207651,8 @@
     "betOn": "OVER 4.5",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 6,
+    "hScore": 1,
     "league": "NLA",
     "source": "manual",
     "altLine": {
@@ -207668,14 +207669,15 @@
     "betType": "OU",
     "decOdds": 1.327,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796496300000,
     "winProb": 0.7085,
     "lockedAt": 1796382563494,
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (70.9% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.3%; the 1-goal cushion is priced from the historical margin curve for this market (about 71% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920878
   },
   {
     "hA": "Ambri-Piotta",
@@ -207686,8 +207688,8 @@
     "betOn": "OVER 4.5",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 3,
     "league": "NLA",
     "source": "manual",
     "altLine": {
@@ -207704,14 +207706,15 @@
     "betType": "OU",
     "decOdds": 1.309,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1796496300000,
     "winProb": 0.7188,
     "lockedAt": 1796382563920,
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (71.9% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 54.4%; the 1-goal cushion is priced from the historical margin curve for this market (about 72% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920880
   },
   {
     "id": "2026-12-05_Assat_KalPa_LIIGA_KalPa+1.5",
@@ -207883,8 +207886,8 @@
     "betOn": "Celta Vigo +3.5",
     "sport": "LIGA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 4,
     "league": "LIGA",
     "source": "manual",
     "altLine": {
@@ -207899,7 +207902,7 @@
     "betType": "SPREAD",
     "decOdds": 1.245,
     "leadMin": 2012,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796500800000,
     "winProb": 0.758,
     "lockedAt": 1796380057995,
@@ -207936,7 +207939,8 @@
         "home": 1.06
       }
     },
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796508706011
   },
   {
     "hA": "Barcelona",
@@ -207947,8 +207951,8 @@
     "betOn": "UNDER 4.5",
     "sport": "LIGA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 4,
     "league": "LIGA",
     "source": "manual",
     "altLine": {
@@ -207965,7 +207969,7 @@
     "betType": "OU",
     "decOdds": 1.28,
     "leadMin": 2012,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1796500800000,
     "winProb": 0.736,
     "lockedAt": 1796380058223,
@@ -208002,7 +208006,8 @@
         "home": 1.06
       }
     },
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796508706012
   },
   {
     "hA": "Bern",
@@ -208013,8 +208018,8 @@
     "betOn": "OVER 4.5",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 3,
+    "hScore": 4,
     "league": "NLA",
     "source": "manual",
     "altLine": {
@@ -208031,14 +208036,15 @@
     "betType": "OU",
     "decOdds": 1.383,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796496300000,
     "winProb": 0.6782,
     "lockedAt": 1796382564504,
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 46.2%; the 1-goal cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920881
   },
   {
     "hA": "Biel",
@@ -208049,8 +208055,8 @@
     "betOn": "OVER 4.5",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 6,
+    "hScore": 0,
     "league": "NLA",
     "source": "manual",
     "altLine": {
@@ -208067,14 +208073,15 @@
     "betType": "OU",
     "decOdds": 1.309,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796496300000,
     "winProb": 0.719,
     "lockedAt": 1796382564970,
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (71.9% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 54.4%; the 1-goal cushion is priced from the historical margin curve for this market (about 72% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920879
   },
   {
     "hA": "Brentford",
@@ -208085,8 +208092,8 @@
     "betOn": "Manchester City +1.5",
     "sport": "PL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 1,
     "league": "PL",
     "source": "manual",
     "altLine": {
@@ -208103,7 +208110,7 @@
     "betType": "SPREAD",
     "decOdds": 1.245,
     "leadMin": 2012,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796500800000,
     "winProb": 0.758,
     "lockedAt": 1796380055348,
@@ -208140,7 +208147,8 @@
         "home": 1.06
       }
     },
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796508705967
   },
   {
     "hA": "Brentford",
@@ -208151,8 +208159,8 @@
     "betOn": "UNDER 4.5",
     "sport": "PL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 1,
     "league": "PL",
     "source": "manual",
     "altLine": {
@@ -208169,7 +208177,7 @@
     "betType": "OU",
     "decOdds": 1.28,
     "leadMin": 2012,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796500800000,
     "winProb": 0.736,
     "lockedAt": 1796380055571,
@@ -208206,7 +208214,8 @@
         "home": 1.06
       }
     },
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796508705968
   },
   {
     "id": "2026-12-05_CAR_TOR_NHL_CARML",
@@ -209044,8 +209053,8 @@
     "betOn": "OVER 4.5",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 4,
+    "hScore": 3,
     "league": "NLA",
     "source": "manual",
     "altLine": {
@@ -209062,14 +209071,15 @@
     "betType": "OU",
     "decOdds": 1.351,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796496300000,
     "winProb": 0.6953,
     "lockedAt": 1796382565527,
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (69.5% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 49.7%; the 1-goal cushion is priced from the historical margin curve for this market (about 70% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920880
   },
   {
     "hA": "Leeds United",
@@ -209839,8 +209849,8 @@
     "betOn": "Lecce +2.5",
     "sport": "SERIEA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 0,
     "league": "SERIEA",
     "source": "manual",
     "altLine": {
@@ -209857,7 +209867,7 @@
     "betType": "SPREAD",
     "decOdds": 1.245,
     "leadMin": 1997,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796499900000,
     "winProb": 0.758,
     "lockedAt": 1796380060158,
@@ -209894,7 +209904,8 @@
         "home": 1.0354223433242506
       }
     },
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920480
   },
   {
     "hA": "Napoli",
@@ -209905,8 +209916,8 @@
     "betOn": "UNDER 4.5",
     "sport": "SERIEA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 0,
     "league": "SERIEA",
     "source": "manual",
     "altLine": {
@@ -209923,7 +209934,7 @@
     "betType": "OU",
     "decOdds": 1.28,
     "leadMin": 1997,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796499900000,
     "winProb": 0.736,
     "lockedAt": 1796380060402,
@@ -209960,7 +209971,8 @@
         "home": 1.0354223433242506
       }
     },
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920481
   },
   {
     "hA": "Nottingham Forest",
@@ -211039,8 +211051,8 @@
     "betOn": "OVER 4.5",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 5,
+    "hScore": 1,
     "league": "NLA",
     "source": "manual",
     "altLine": {
@@ -211057,14 +211069,15 @@
     "betType": "OU",
     "decOdds": 1.31,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796496300000,
     "winProb": 0.7184,
     "lockedAt": 1796382566584,
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (71.8% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 54.3%; the 1-goal cushion is priced from the historical margin curve for this market (about 72% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796506920882
   },
   {
     "hA": "Zurich",
@@ -211075,14 +211088,14 @@
     "betOn": "Zurich ML",
     "sport": "NLA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 5,
+    "hScore": 1,
     "league": "NLA",
     "source": "manual",
     "betType": "ML",
     "decOdds": 1.33,
     "leadMin": 1896,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1796496300000,
     "winProb": 0.7135229386419797,
     "lockedAt": 1796382566002,
@@ -211092,7 +211105,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.7096,
-    "priceSource": "market"
+    "priceSource": "market",
+    "settledAt": 1796506920882
   },
   {
     "id": "2026-12-06_AC Milan_Parma_SERIEA_ACMilan-0.5",
