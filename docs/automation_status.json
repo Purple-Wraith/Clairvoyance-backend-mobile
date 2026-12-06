@@ -1,9 +1,9 @@
 {
   "lastSettle": {
-    "tsUTC": "2026-12-05T22:11:47Z",
-    "tsMT": "2026-12-05 03:11 PM MT",
+    "tsUTC": "2026-12-06T01:09:48Z",
+    "tsMT": "2026-12-05 06:09 PM MT",
     "ok": true,
-    "detail": "4 bet(s) settled"
+    "detail": "settle check ran -- nothing pending to settle"
   },
   "lastLock": {
     "tsUTC": "2026-12-05T21:20:24Z",
