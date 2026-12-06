@@ -208230,10 +208230,10 @@
     "ml": "-303",
     "decOdds": 1.33,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796481394190,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 4,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: CAR ML \u2014 HIGH PROB (73.4% win prob, EV -2.3% \u00b7 MARKET PRICE -303 (EV at market -2.3%) \u00b7 MARKET-BLENDED: model 77.8% \u00b7 no-vig market 71.9% \u2192 73.4% (alpha 0.75))\nMODEL: Projected 2.3\u20134.2 (total 6.5) (OT/SO in 12% of outcomes), from an exact Poisson distribution (not a simulation).\nWHY: Best market: CAR ML graded HIGH PROB (73.4%, EV -2.3%). GSAx: +8.9 vs -3.1 (injury adj: CAR: Nikolaj Ehlers LW DAY-TO-DAY, Andrei Svechnikov LW DAY-TO-DAY -> scoring -2.4%) favors CAR. MC 77% / xGF 57% / hv +9.4pp / ST -0.9pp / SQ +4.7pp \u00b7 ML market blend (alpha 0.75): model 77.8% \u00b7 no-vig market 71.9% \u2192 73.4%; Puck line market blend (alpha 0.70): model 59.5% \u00b7 no-vig market 51.2% \u2192 53.7%; O/U market blend (alpha 0.65): model 48.6% \u00b7 no-vig market 51.2% \u2192 50.3%. Half-unit play.",
@@ -208243,7 +208243,8 @@
     "blendAlpha": 0.75,
     "startMs": 1796515200000,
     "leadMin": 563,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796527286073
   },
   {
     "id": "2026-12-05_CAR_TOR_NHL_UNDER7.5",
@@ -208258,10 +208259,10 @@
     "ml": "-341",
     "decOdds": 1.293,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796505621788,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 4,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (72.8% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.1%; the 1-goal cushion is priced from the historical margin curve for this market (about 73% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -208279,7 +208280,8 @@
     },
     "startMs": 1796515200000,
     "leadMin": 160,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796527286074
   },
   {
     "id": "2026-12-05_CGY_WSH_NHL_UNDER7.5",
@@ -208502,10 +208504,10 @@
     "ml": "-251",
     "decOdds": 1.399,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796481387777,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 103,
+    "aScore": 117,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 199.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted OVER 207.5 to OVER 199.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 63.2%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nMODEL: Projected 107.9\u2013106.1 (total 214.0), from an exact normal distribution (not a simulation).",
@@ -208521,7 +208523,8 @@
     },
     "startMs": 1796517000000,
     "leadMin": 594,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796527833511
   },
   {
     "hA": "Djurgarden",
@@ -208788,8 +208791,8 @@
     "betOn": "IU -6.5",
     "sport": "CFB",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 21,
+    "hScore": 31,
     "league": "CFB",
     "source": "manual",
     "altLine": {
@@ -208806,14 +208809,15 @@
     "betType": "SPREAD",
     "decOdds": 1.373,
     "leadMin": 2307,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796518800000,
     "winProb": 0.6836,
     "lockedAt": 1796380361527,
     "reasoning": "PICK: IU -6.5 \u2014 ADJUSTED LINE (68.4% estimated win prob at this line)\nADJUSTED LINE: moved 7.5 pts from the posted IU -14.0 to IU -6.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 43.7%; the 7.5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796532680435
   },
   {
     "hA": "IU",
@@ -208824,8 +208828,8 @@
     "betOn": "OVER 33.5",
     "sport": "CFB",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 21,
+    "hScore": 31,
     "league": "CFB",
     "source": "manual",
     "altLine": {
@@ -208840,14 +208844,15 @@
     "betType": "OU",
     "decOdds": 1.378,
     "leadMin": 2307,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1796518800000,
     "winProb": 0.6806,
     "lockedAt": 1796380361145,
     "reasoning": "PICK: OVER 33.5 \u2014 ADJUSTED LINE (68.1% estimated win prob at this line)\nADJUSTED LINE: moved 5 pts from the posted OVER 38.5 to OVER 33.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 65.3%; the 5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nMODEL: Projected margin -11.4 (IU), total 44.0, from an exact normal distribution (not a simulation).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1796532680436
   },
   {
     "id": "2026-12-05_JYP_Ilves_LIIGA_JYP+1.5",
@@ -209428,10 +209433,10 @@
     "ml": "-227",
     "decOdds": 1.44,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796481394855,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: MIN ML \u2014 HIGH PROB (68.4% win prob, EV -1.4% \u00b7 MARKET PRICE -227 (EV at market -1.4%) \u00b7 MARKET-BLENDED: model 74.1% \u00b7 no-vig market 66.4% \u2192 68.4% (alpha 0.75))\nMODEL: Projected 2.0\u20133.7 (total 5.8) (OT/SO in 13% of outcomes), from an exact Poisson distribution (not a simulation).\nWHY: Best market: MIN ML graded HIGH PROB (68.4%, EV -1.4%). GSAx: +14.2 vs -1.5 (injury adj: MIN: Danila Yurov RW OUT, Olli Maatta D OUT -> scoring -1.2%) favors MIN. MC 77% / xGF 54% / hv +2.7pp / ST +1.2pp / SQ +1.0pp \u00b7 ML market blend (alpha 0.75): model 74.1% \u00b7 no-vig market 66.4% \u2192 68.4%; Puck line market blend (alpha 0.70): model 58.3% \u00b7 no-vig market 45.3% \u2192 49.2%; O/U market blend (alpha 0.65): model 50.5% \u00b7 no-vig market 55.7% \u2192 53.9%. Half-unit play.",
@@ -209441,7 +209446,8 @@
     "blendAlpha": 0.75,
     "startMs": 1796518800000,
     "leadMin": 623,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796530283840
   },
   {
     "id": "2026-12-05_MIN_PHI_NHL_OVER4.5",
@@ -209456,10 +209462,10 @@
     "ml": "-369",
     "decOdds": 1.271,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1796481395336,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (74.2% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 53.9%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -209477,7 +209483,8 @@
     },
     "startMs": 1796518800000,
     "leadMin": 623,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796530283841
   },
   {
     "id": "2026-12-05_MTL_FLA_NHL_FLA+1.5",
