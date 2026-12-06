@@ -3162,9 +3162,9 @@
       "homeName": "Kometa Brno",
       "away": "QDufxqpt",
       "awayName": "Vitkovice",
-      "state": "pre",
-      "homeScore": null,
-      "awayScore": null,
+      "state": "post",
+      "homeScore": 2,
+      "awayScore": 1,
       "ou": null,
       "odds": {
         "ml": {
@@ -3272,9 +3272,7 @@
           "bet365.us"
         ],
         "at": "2026-12-06T08:19:26Z"
-      },
-      "carried": true,
-      "lastSeen": "2026-12-06T12:19Z"
+      }
     },
     {
       "id": "EgxMlKEb",
@@ -3283,9 +3281,9 @@
       "homeName": "Plzen",
       "away": "rgfiJkOs",
       "awayName": "Litvinov",
-      "state": "pre",
-      "homeScore": null,
-      "awayScore": null,
+      "state": "post",
+      "homeScore": 1,
+      "awayScore": 2,
       "ou": null,
       "odds": {
         "ml": {
@@ -3385,9 +3383,7 @@
           "bet365.us"
         ],
         "at": "2026-12-06T08:19:33Z"
-      },
-      "carried": true,
-      "lastSeen": "2026-12-06T12:19Z"
+      }
     },
     {
       "id": "b7kH94qe",
@@ -3638,5 +3634,6 @@
       "awayScore": null,
       "ou": null
     }
-  ]
+  ],
+  "resultsRefreshedAt": "2026-12-06 19:21 UTC"
 }

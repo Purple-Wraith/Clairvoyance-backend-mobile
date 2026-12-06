@@ -212784,10 +212784,10 @@
     "ml": "-110",
     "decOdds": 1.91,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796463963394,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 4,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -212827,7 +212827,8 @@
     },
     "startMs": 1796576400000,
     "leadMin": 1874,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796583110461
   },
   {
     "id": "2026-12-06_Juventus_Udinese_SERIEA_OVER1.5",
@@ -212842,10 +212843,10 @@
     "ml": "-357",
     "decOdds": 1.28,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796463964316,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 4,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -212893,7 +212894,8 @@
     },
     "startMs": 1796576400000,
     "leadMin": 1874,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796583110461
   },
   {
     "id": "2026-12-06_Juventus_Udinese_SERIEA_Udinese+2.5",
@@ -212908,10 +212910,10 @@
     "ml": "-408",
     "decOdds": 1.245,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1796463963877,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 4,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -212959,7 +212961,8 @@
     },
     "startMs": 1796576400000,
     "leadMin": 1874,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796583110462
   },
   {
     "id": "2026-12-06_Karlovy Vary_Mountfield HK_EXTRALIGA_MountfieldHK+1.5",
@@ -213040,10 +213043,10 @@
     "ml": "-183",
     "decOdds": 1.545,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796462867768,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 5.5 \u2014 OPTIMAL (67.7% win prob, EV +4.6% \u00b7 MARKET PRICE -183 (EV at market +4.6%) \u00b7 MARKET-BLENDED: model 64.3% \u00b7 no-vig market 60.3% \u2192 67.7% (alpha 0.65))\nMODEL: Projected 2.4\u20133.0 (total 5.5) (OT/SO in 17% of outcomes) \u2014 UNDER hits 64.3% of outcomes vs the 5.5 line, from an exact Poisson distribution (not a simulation).\nWHY: Blended GF/GA per game: Kometa Brno 2.46/2.71 (24GP this season, 52GP prior) vs Vitkovice 2.20/3.24 (25GP, 52GP prior). Market line: 5.5 (Kometa Brno 4.90, Vitkovice 5.20). Record: Kometa Brno 7-10-4OTW-3OTL vs Vitkovice 5-14-3OTW-3OTL. Exact-Poisson proj: Vitkovice 2.4 \u2013 Kometa Brno 3.0 (5.5 total vs 5.5 line). Combined scoring rate supports a tighter finish under the 5.5 line. Ensemble: Poisson model 70% / Bayesian log5 30%. ML market blend (alpha 0.75): model 61.1% \u00b7 no-vig market 66.7% \u2192 65.3%; Puck line market blend (alpha 0.70): model 40.5% \u00b7 no-vig market 43.4% \u2192 42.5%; O/U market blend (alpha 0.65): model 35.7% \u00b7 no-vig market 39.7% \u00b7 euro under-bias adj (books overprice overs) \u2192 32.3%. Standard-unit play.",
@@ -213053,7 +213056,8 @@
     "blendAlpha": 0.65,
     "startMs": 1796572800000,
     "leadMin": 1832,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796583110865
   },
   {
     "id": "2026-12-06_Lazio_Atalanta_SERIEA_Atalanta+2.5",
@@ -214133,10 +214137,10 @@
     "ml": "-244",
     "decOdds": 1.41,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1796462868196,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 2,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: Plzen ML \u2014 HIGH PROB (66.3% win prob, EV -6.5% \u00b7 MARKET PRICE -244 (EV at market -6.5%) \u00b7 MARKET-BLENDED: model 66.3% \u00b7 no-vig market 66.3% \u2192 66.3% (alpha 0.75))\nMODEL: Projected 2.1\u20132.9 (total 5.1) (OT/SO in 17% of outcomes), from an exact Poisson distribution (not a simulation).\nWHY: Blended GF/GA per game: Plzen 2.60/2.28 (25GP this season, 52GP prior) vs Litvinov 2.08/2.84 (25GP, 52GP prior). Market line: 4.5 (Plzen 4.40, Litvinov 4.80). Record: Plzen 7-7-10OTW-1OTL vs Litvinov 7-14-3OTW-1OTL. Exact-Poisson proj: Litvinov 2.1 \u2013 Plzen 2.9 (5.1 total vs 4.5 line). Plzen's scoring edge versus the moneyline price. Ensemble: Poisson model 70% / Bayesian log5 30%. ML market blend (alpha 0.75): model 66.3% \u00b7 no-vig market 66.3% \u2192 66.3%; Puck line market blend (alpha 0.70): model 41.2% \u00b7 no-vig market 42.4% \u2192 42.0%; O/U market blend (alpha 0.65): model 59.0% \u00b7 no-vig market 58.9% \u2192 59.0%. Half-unit play.",
@@ -214146,7 +214150,8 @@
     "blendAlpha": 0.75,
     "startMs": 1796574600000,
     "leadMin": 1862,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796584934925
   },
   {
     "id": "2026-12-06_Plzen_Litvinov_EXTRALIGA_UNDER5.5",
@@ -214161,10 +214166,10 @@
     "ml": "-250",
     "decOdds": 1.4,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796462868366,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 2,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 5.5 \u2014 ADJUSTED LINE (66.9% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 4.5 to UNDER 5.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 41.0%; the 1-goal cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -214182,7 +214187,8 @@
     },
     "startMs": 1796574600000,
     "leadMin": 1862,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1796584934927
   },
   {
     "id": "2026-12-06_SEA_BUF_NHL_UNDER7.5",
