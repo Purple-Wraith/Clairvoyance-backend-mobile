@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 07:41 UTC",
+  "generated_at": "2026-12-08 12:01 UTC",
   "season": "2026-2027",
   "teams": {
     "UDlHJ9wl": {
@@ -3278,11 +3278,11 @@
       "ou": 4.5,
       "odds": {
         "ml": {
-          "home": 1.425,
-          "away": 2.775,
+          "home": 1.4,
+          "away": 2.75,
           "homeBest": 1.45,
           "awayBest": 2.85,
-          "books": 4
+          "books": 5
         },
         "ou": [
           {
@@ -3303,11 +3303,11 @@
           },
           {
             "line": 3.5,
-            "over": 1.35,
-            "under": 2.95,
+            "over": 1.355,
+            "under": 2.975,
             "overBest": 1.36,
             "underBest": 3.15,
-            "books": 3
+            "books": 4
           },
           {
             "line": 4.5,
@@ -3319,10 +3319,10 @@
           },
           {
             "line": 5.5,
-            "over": 2.625,
+            "over": 2.65,
             "under": 1.445,
             "overBest": 2.7,
-            "underBest": 1.54,
+            "underBest": 1.45,
             "books": 4
           },
           {
@@ -3377,11 +3377,12 @@
         "fmt": "decimal",
         "bk": [
           "BetMGM.us",
+          "Betr",
           "DraftKings",
           "Fanatics",
           "bet365.us"
         ],
-        "at": "2026-12-08T07:41:27Z"
+        "at": "2026-12-08T12:01:34Z"
       }
     },
     {
