@@ -247,30 +247,6 @@
   },
   {
     "league": "LIIGA",
-    "ts": "2026-12-01T09:50:44Z",
-    "fixtures": 105,
-    "results": 111
-  },
-  {
-    "league": "SHL",
-    "ts": "2026-12-01T09:53:30Z",
-    "fixtures": 110,
-    "results": 109
-  },
-  {
-    "league": "NLA",
-    "ts": "2026-12-01T09:56:35Z",
-    "fixtures": 107,
-    "results": 106
-  },
-  {
-    "league": "EXTRALIGA",
-    "ts": "2026-12-01T09:58:28Z",
-    "fixtures": 112,
-    "results": 108
-  },
-  {
-    "league": "LIIGA",
     "ts": "2026-12-01T12:15:42Z",
     "fixtures": 105,
     "results": 111
@@ -1798,5 +1774,29 @@
     "ts": "2026-12-11T21:52:44Z",
     "fixtures": 80,
     "results": 355
+  },
+  {
+    "league": "LIIGA",
+    "ts": "2026-12-12T01:27:40Z",
+    "fixtures": 17,
+    "results": 17
+  },
+  {
+    "league": "SHL",
+    "ts": "2026-12-12T01:29:03Z",
+    "fixtures": 15,
+    "results": 15
+  },
+  {
+    "league": "NLA",
+    "ts": "2026-12-12T01:30:51Z",
+    "fixtures": 12,
+    "results": 13
+  },
+  {
+    "league": "EXTRALIGA",
+    "ts": "2026-12-12T01:32:15Z",
+    "fixtures": 15,
+    "results": 15
   }
 ]

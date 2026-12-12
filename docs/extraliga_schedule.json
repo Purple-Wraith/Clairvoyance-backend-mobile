@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 22:16 UTC",
+  "generated_at": "2026-12-12 02:49 UTC",
   "season": "2026-2027",
   "teams": {
     "UDlHJ9wl": {
@@ -3318,7 +3318,7 @@
       "state": "pre",
       "homeScore": null,
       "awayScore": null,
-      "ou": 5.5,
+      "ou": null,
       "odds": {
         "ml": {
           "home": 1.535,
@@ -3424,7 +3424,7 @@
           "Fanatics",
           "bet365.us"
         ],
-        "at": "2026-12-11T22:16:30Z"
+        "at": "2026-12-12T01:32:09Z"
       }
     },
     {
