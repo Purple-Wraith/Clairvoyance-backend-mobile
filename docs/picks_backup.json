@@ -221762,10 +221762,10 @@
     "ml": "-268",
     "decOdds": 1.373,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796986146710,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 27,
+    "aScore": 24,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: NAVY +4.5 \u2014 ADJUSTED LINE (68.4% estimated win prob at this line)\nADJUSTED LINE: moved 7.5 pts from the posted NAVY -3.0 to NAVY +4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 40.0%; the 7.5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -221783,7 +221783,8 @@
     },
     "startMs": 1797105600000,
     "leadMin": 1991,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797117684897
   },
   {
     "id": "2026-12-12_ARMY_NAVY_CFB_UNDER43.5",
@@ -221798,10 +221799,10 @@
     "ml": "-268",
     "decOdds": 1.374,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1796986147249,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 27,
+    "aScore": 24,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 43.5 \u2014 ADJUSTED LINE (68.3% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted UNDER 36.5 to UNDER 43.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 15.4%; the 7-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -221819,7 +221820,8 @@
     },
     "startMs": 1797105600000,
     "leadMin": 1991,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797117684897
   },
   {
     "hA": "Assat",
@@ -222254,10 +222256,10 @@
     "ml": "-408",
     "decOdds": 1.245,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796985653668,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -222305,7 +222307,8 @@
     },
     "startMs": 1797104700000,
     "leadMin": 1984,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797112880907
   },
   {
     "id": "2026-12-12_Como_Bologna_SERIEA_UNDER3.5",
@@ -222320,10 +222323,10 @@
     "ml": "-357",
     "decOdds": 1.28,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796985653881,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -222371,7 +222374,8 @@
     },
     "startMs": 1797104700000,
     "leadMin": 1984,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797112880908
   },
   {
     "hA": "DAL",
@@ -223484,8 +223488,8 @@
     "betOn": "MEM -3.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 103,
+    "hScore": 136,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -223500,14 +223504,15 @@
     "betType": "SPREAD",
     "decOdds": 1.376,
     "leadMin": 377,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797112800000,
     "winProb": 0.682,
     "lockedAt": 1797090206845,
     "reasoning": "PICK: MEM -3.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted MEM -9.5 to MEM -3.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 64.4%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nMODEL: Projected 106.0\u2013120.2 (total 226.2), from an exact normal distribution (not a simulation).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797121909740
   },
   {
     "hA": "MEM",
@@ -223518,8 +223523,8 @@
     "betOn": "UNDER 234.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 103,
+    "hScore": 136,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -223536,14 +223541,15 @@
     "betType": "OU",
     "decOdds": 1.399,
     "leadMin": 377,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1797112800000,
     "winProb": 0.67,
     "lockedAt": 1797090207741,
     "reasoning": "PICK: UNDER 234.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted UNDER 226.5 to UNDER 234.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.6%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797121909741
   },
   {
     "hA": "MIA",
@@ -223626,14 +223632,14 @@
     "betOn": "MIN ML",
     "sport": "NHL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 3,
     "league": "NHL",
     "source": "manual",
     "betType": "ML",
     "decOdds": 1.5,
     "leadMin": 286,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797107400000,
     "winProb": 0.654049562035225,
     "lockedAt": 1797090221897,
@@ -223643,7 +223649,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.6381,
-    "priceSource": "market"
+    "priceSource": "market",
+    "settledAt": 1797117684422
   },
   {
     "hA": "MIN",
@@ -223654,8 +223661,8 @@
     "betOn": "UNDER 7.5",
     "sport": "NHL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 1,
+    "hScore": 3,
     "league": "NHL",
     "source": "manual",
     "altLine": {
@@ -223672,14 +223679,15 @@
     "betType": "OU",
     "decOdds": 1.257,
     "leadMin": 286,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797107400000,
     "winProb": 0.7505,
     "lockedAt": 1797090222462,
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (75.0% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 55.5%; the 1-goal cushion is priced from the historical margin curve for this market (about 75% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797117684423
   },
   {
     "hA": "Manchester City",
@@ -224299,10 +224307,10 @@
     "ml": "-357",
     "decOdds": 1.28,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1796985651643,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -224350,7 +224358,8 @@
     },
     "startMs": 1797105600000,
     "leadMin": 1999,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797112880760
   },
   {
     "id": "2026-12-12_Real Betis_Racing Santander_LIGA_RacingSantander+2.5",
@@ -224365,10 +224374,10 @@
     "ml": "-408",
     "decOdds": 1.245,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1796985651433,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -224416,7 +224425,8 @@
     },
     "startMs": 1797105600000,
     "leadMin": 1999,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797112880760
   },
   {
     "id": "2026-12-12_Real Betis_Racing Santander_LIGA_RealBetisWin",
@@ -224431,10 +224441,10 @@
     "ml": "-110",
     "decOdds": 1.91,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1796985650939,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -224474,7 +224484,8 @@
     },
     "startMs": 1797105600000,
     "leadMin": 1999,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797112880761
   },
   {
     "hA": "SEA",
@@ -224521,8 +224532,8 @@
     "betOn": "UNDER 7.5",
     "sport": "NHL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 2,
+    "hScore": 1,
     "league": "NHL",
     "source": "manual",
     "altLine": {
@@ -224539,14 +224550,15 @@
     "betType": "OU",
     "decOdds": 1.281,
     "leadMin": 286,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797107400000,
     "winProb": 0.7356,
     "lockedAt": 1797090221336,
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (73.6% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.5%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797120076100
   },
   {
     "id": "2026-12-12_TOR_VGK_NHL_TOR+1.5",
@@ -243376,11 +243388,14 @@
     },
     "betType": "PROP",
     "decOdds": 1.4065040650406504,
-    "outcome": "pending",
+    "outcome": "win",
     "winProb": 0.68,
     "lockedAt": 1797090215512,
     "reasoning": "PICK: Cedric Coward OVER REB 7.5 \u2014 OPTIMAL (66% model hit rate)\nMODEL: projection 8.63 REB (season average 8, last-5 form 8.4, opponent adjustment +0.6) vs the 7.5 line, spread \u03c3 2.8, from an exact normal distribution (not a simulation).\nWHY: Cedric Coward averages 8.0 rpg across 24 games this season. Opp MIL DRtg 120.9 vs a 114.4 league average computed from every currently-loaded team, a 6% boost folded into the projection. Game pace 97.9 (+0.9%), MEM offense 117.6 vs a 114.4 league average. No head-to-head history vs MIL this season or historically is factored in yet \u2014 likelihood is directional (modeled variance assumption), not a market-calibrated probability.\nPRICE: the line is the player's own season average rounded to a half point (about where a book would post it) and the price is derived from the model's probability -- no sportsbook prop line or price is captured, so no edge or EV is claimed.",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797121910264,
+    "playerResult": 11,
+    "playerMin": 30
   },
   {
     "hA": "CLE",
