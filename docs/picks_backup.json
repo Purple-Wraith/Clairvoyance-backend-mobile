@@ -225248,8 +225248,8 @@
     "betOn": "OVER 37.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 33,
+    "hScore": 32,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -225266,14 +225266,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177094399,
     "reasoning": "PICK: OVER 37.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted OVER 43.5 to OVER 37.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.9%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797199297201
   },
   {
     "hA": "BAL",
@@ -225284,8 +225285,8 @@
     "betOn": "TB +8.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 33,
+    "hScore": 32,
     "league": "NFL",
     "lineup": {
       "src": "espn",
@@ -225310,7 +225311,7 @@
     "betType": "SPREAD",
     "decOdds": 1.393,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6728,
     "lockedAt": 1797177094124,
@@ -225320,7 +225321,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.5,
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797199297201
   },
   {
     "hA": "BKN",
@@ -225331,8 +225333,8 @@
     "betOn": "BOS -2.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 115,
+    "hScore": 105,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -225349,14 +225351,15 @@
     "betType": "SPREAD",
     "decOdds": 1.376,
     "leadMin": 248,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797192000000,
     "winProb": 0.682,
     "lockedAt": 1797177101224,
     "reasoning": "PICK: BOS -2.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted BOS -8.5 to BOS -2.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.5%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797202907271
   },
   {
     "hA": "BKN",
@@ -225367,8 +225370,8 @@
     "betOn": "OVER 203.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 115,
+    "hScore": 105,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -225385,14 +225388,15 @@
     "betType": "OU",
     "decOdds": 1.399,
     "leadMin": 248,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797192000000,
     "winProb": 0.67,
     "lockedAt": 1797177101428,
     "reasoning": "PICK: OVER 203.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted OVER 211.5 to OVER 203.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 59.8%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797202907272
   },
   {
     "id": "2026-12-13_Brighton & Hove Albion_Everton_PL_SOC_Brighton&HoveAlbionWin",
@@ -225672,8 +225676,8 @@
     "betOn": "OVER 39.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 35,
+    "hScore": 52,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -225690,14 +225694,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177093724,
     "reasoning": "PICK: OVER 39.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted OVER 45.5 to OVER 39.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.9%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909566
   },
   {
     "hA": "CHI",
@@ -225804,8 +225809,8 @@
     "betOn": "UNDER 54.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 20,
+    "hScore": 30,
     "league": "NFL",
     "lineup": {
       "src": "espn",
@@ -225829,7 +225834,7 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 129,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177088305,
@@ -225839,7 +225844,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.5,
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909561
   },
   {
     "hA": "CLE",
@@ -225850,8 +225856,8 @@
     "betOn": "CLE +3.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 13,
+    "hScore": 27,
     "league": "NFL",
     "lineup": {
       "src": "espn",
@@ -225875,7 +225881,7 @@
     "betType": "SPREAD",
     "decOdds": 1.368,
     "leadMin": 129,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6862,
     "lockedAt": 1797177089000,
@@ -225885,7 +225891,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.5,
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909567
   },
   {
     "hA": "CLE",
@@ -225896,8 +225903,8 @@
     "betOn": "OVER 30.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 13,
+    "hScore": 27,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -225914,14 +225921,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 129,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177089367,
     "reasoning": "PICK: OVER 30.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted OVER 36.5 to OVER 30.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.5%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909567
   },
   {
     "id": "2026-12-13_Coventry City_Aston Villa_PL_SOC_CoventryCity+1.5",
@@ -226070,10 +226078,10 @@
     "ml": "-408",
     "decOdds": 1.245,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797072433625,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -226121,7 +226129,8 @@
     },
     "startMs": 1797188400000,
     "leadMin": 1933,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797196909093
   },
   {
     "id": "2026-12-13_Crystal Palace_Manchester United_PL_SOC_UNDER4.5",
@@ -226136,10 +226145,10 @@
     "ml": "-357",
     "decOdds": 1.28,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797072433970,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -226187,7 +226196,8 @@
     },
     "startMs": 1797188400000,
     "leadMin": 1933,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797196909094
   },
   {
     "hA": "DET",
@@ -226198,8 +226208,8 @@
     "betOn": "DET -3.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 24,
+    "hScore": 31,
     "league": "NFL",
     "lineup": {
       "src": "espn",
@@ -226223,7 +226233,7 @@
     "betType": "SPREAD",
     "decOdds": 1.393,
     "leadMin": 129,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6728,
     "lockedAt": 1797177089874,
@@ -226233,7 +226243,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.5,
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909568
   },
   {
     "hA": "DET",
@@ -226244,8 +226255,8 @@
     "betOn": "UNDER 59.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 24,
+    "hScore": 31,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -226262,14 +226273,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177090275,
     "reasoning": "PICK: UNDER 59.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted UNDER 53.5 to UNDER 59.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.6%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909568
   },
   {
     "id": "2026-12-13_Deportivo_Athletic Club_LIGA_Deportivo+2.5",
@@ -226485,8 +226497,8 @@
     "betOn": "DET +7.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 108,
+    "hScore": 122,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -226503,14 +226515,15 @@
     "betType": "SPREAD",
     "decOdds": 1.376,
     "leadMin": 368,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1797199200000,
     "winProb": 0.682,
     "lockedAt": 1797177102793,
     "reasoning": "PICK: DET +7.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted DET +1.5 to DET +7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 60.0%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797208286637
   },
   {
     "hA": "IND",
@@ -226521,8 +226534,8 @@
     "betOn": "OVER 210.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 108,
+    "hScore": 122,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -226539,14 +226552,15 @@
     "betType": "OU",
     "decOdds": 1.399,
     "leadMin": 368,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797199200000,
     "winProb": 0.67,
     "lockedAt": 1797177103179,
     "reasoning": "PICK: OVER 210.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted OVER 218.5 to OVER 210.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.7%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797208286637
   },
   {
     "id": "2026-12-13_Internazionale_Torino_SERIEA_Internazionale-0.5",
@@ -226750,8 +226764,8 @@
     "betOn": "LV +3.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 41,
+    "hScore": 18,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -226768,14 +226782,15 @@
     "betType": "SPREAD",
     "decOdds": 1.368,
     "leadMin": 313,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1797195900000,
     "winProb": 0.6862,
     "lockedAt": 1797177095240,
     "reasoning": "PICK: LV +3.5 \u2014 ADJUSTED LINE (68.6% estimated win prob at this line)\nADJUSTED LINE: moved 6.5 pts from the posted LV -3.0 to LV +3.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.1%; the 6.5-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797208287303
   },
   {
     "hA": "LV",
@@ -226786,8 +226801,8 @@
     "betOn": "OVER 37.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 41,
+    "hScore": 18,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -226802,7 +226817,7 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 313,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797195900000,
     "winProb": 0.6778,
     "lockedAt": 1797177094811,
@@ -226812,7 +226827,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.5,
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797208287303
   },
   {
     "id": "2026-12-13_Lazio_AS Roma_SERIEA_ASRoma+0.5",
@@ -226945,8 +226961,8 @@
     "betOn": "CHI ML",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 29,
+    "hScore": 23,
     "league": "NFL",
     "lineup": {
       "src": "espn",
@@ -226962,13 +226978,14 @@
     "betType": "ML",
     "decOdds": 1.1317523056653491,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.8835562908061323,
     "lockedAt": 1797177091066,
     "reasoning": "PICK: CHI ML \u2014 SKIP (88.4% win prob, EV +0.0%)\nMODEL: Projected margin -16.7 (CHI), total 40.1, from an exact normal distribution (not a simulation).\nWHY: CHI ML \u00b7 SKIP \u00b7 88.4% \u00b7 EV +0.0% Point differential: MIA -135 (1-11), CHI +87 (10-2). MIA is home, getting the model's 1.8-point default home-field edge. Injury adjustment: MIA: Ollie Gordon II RB DOUBTFUL (-0.3 pts) | CHI: D'Andre Swift RB QUESTIONABLE, Colston Loveland TE OUT (-0.5 pts); margin -0.2 for MIA, total -0.4. MIA injury notes: Malik Willis (Injured Reserve, Groin); Jared Wayne (Out, Quadriceps). CHI injury notes: D'Andre Swift (Questionable, Knee); Hayden Large (Injured Reserve, Abdomen).",
     "lockOrigin": "auto",
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797196909563
   },
   {
     "hA": "MIA",
@@ -226979,8 +226996,8 @@
     "betOn": "OVER 33.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 29,
+    "hScore": 23,
     "league": "NFL",
     "lineup": {
       "src": "espn",
@@ -227006,7 +227023,7 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177090699,
@@ -227016,7 +227033,8 @@
     "lockOrigin": "auto",
     "lockTiming": "pre",
     "marketProb": 0.5,
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909563
   },
   {
     "hA": "NYJ",
@@ -227027,8 +227045,8 @@
     "betOn": "DEN +3.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 24,
+    "hScore": 22,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -227045,14 +227063,15 @@
     "betType": "SPREAD",
     "decOdds": 1.368,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6862,
     "lockedAt": 1797177091311,
     "reasoning": "PICK: DEN +3.5 \u2014 ADJUSTED LINE (68.6% estimated win prob at this line)\nADJUSTED LINE: moved 6.5 pts from the posted DEN -3.0 to DEN +3.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.2%; the 6.5-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797199297199
   },
   {
     "hA": "NYJ",
@@ -227063,8 +227082,8 @@
     "betOn": "OVER 36.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 24,
+    "hScore": 22,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -227081,14 +227100,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177091754,
     "reasoning": "PICK: OVER 36.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted OVER 42.5 to OVER 36.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.9%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797199297199
   },
   {
     "id": "2026-12-13_NYR_CBJ_NHL_CBJ+1.5",
@@ -227167,10 +227187,10 @@
     "ml": "-408",
     "decOdds": 1.245,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797072440967,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -227218,7 +227238,8 @@
     },
     "startMs": 1797191100000,
     "leadMin": 1978,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797199296910
   },
   {
     "id": "2026-12-13_Napoli_AC Milan_SERIEA_UNDER3.5",
@@ -227233,10 +227254,10 @@
     "ml": "-357",
     "decOdds": 1.28,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797072441423,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 1,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -227284,7 +227305,8 @@
     },
     "startMs": 1797191100000,
     "leadMin": 1978,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797199296910
   },
   {
     "hA": "OKC",
@@ -227295,8 +227317,8 @@
     "betOn": "OVER 214.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 110,
+    "hScore": 116,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -227313,14 +227335,15 @@
     "betType": "OU",
     "decOdds": 1.399,
     "leadMin": 278,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797193800000,
     "winProb": 0.67,
     "lockedAt": 1797177102250,
     "reasoning": "PICK: OVER 214.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted OVER 222.5 to OVER 214.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.9%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797205897769
   },
   {
     "hA": "OKC",
@@ -227331,8 +227354,8 @@
     "betOn": "TOR +10.5",
     "sport": "NBA",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 110,
+    "hScore": 116,
     "league": "NBA",
     "source": "manual",
     "altLine": {
@@ -227349,14 +227372,15 @@
     "betType": "SPREAD",
     "decOdds": 1.376,
     "leadMin": 278,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797193800000,
     "winProb": 0.682,
     "lockedAt": 1797177101916,
     "reasoning": "PICK: TOR +10.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted TOR +4.5 to TOR +10.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 53.7%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797205897770
   },
   {
     "hA": "PHI",
@@ -227589,10 +227613,10 @@
     "ml": "-357",
     "decOdds": 1.28,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797072437417,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 5,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -227640,7 +227664,8 @@
     },
     "startMs": 1797192000000,
     "leadMin": 1993,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797199296857
   },
   {
     "id": "2026-12-13_Real Madrid_Osasuna_LIGA_Osasuna+3.5",
@@ -227655,10 +227680,10 @@
     "ml": "-408",
     "decOdds": 1.245,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1797072437186,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 5,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -227706,7 +227731,8 @@
     },
     "startMs": 1797192000000,
     "leadMin": 1993,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797199296858
   },
   {
     "id": "2026-12-13_Real Madrid_Osasuna_LIGA_RealMadridWin",
@@ -227721,10 +227747,10 @@
     "ml": "-110",
     "decOdds": 1.91,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797072436630,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 5,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "socFactors": {
@@ -227764,7 +227790,8 @@
     },
     "startMs": 1797192000000,
     "leadMin": 1993,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797199296858
   },
   {
     "id": "2026-12-13_Real Sociedad_Getafe_LIGA_Getafe+2.5",
@@ -228041,6 +228068,40 @@
     "priceSource": "estimated"
   },
   {
+    "hA": "SA",
+    "id": "2026-12-13_SA_LAC_NBA_SAML",
+    "ml": "-420",
+    "awA": "LAC",
+    "date": "2026-12-13",
+    "betOn": "SA ML",
+    "sport": "NBA",
+    "wager": 0,
+    "aScore": null,
+    "hScore": null,
+    "league": "NBA",
+    "lineup": {
+      "src": "espn",
+      "notes": [
+        "SA: Dylan Harper OUT (already in the model's injury input)",
+        "SA: De'Aaron Fox OUT (already in the model's injury input)"
+      ],
+      "action": "none",
+      "status": "confirmed",
+      "checkedAt": "2026-12-13T23:43:26Z"
+    },
+    "source": "manual",
+    "betType": "ML",
+    "decOdds": 1.2380952380952381,
+    "leadMin": 17,
+    "outcome": "pending",
+    "startMs": 1797206400000,
+    "winProb": 0.767536445834564,
+    "lockedAt": 1797205408201,
+    "reasoning": "PICK: SA ML \u2014 SKIP (76.8% win prob, EV -5.0%)\nMODEL: Projected 103.6\u2013117.2 (total 220.8), from an exact normal distribution (not a simulation).",
+    "lockOrigin": "auto",
+    "lockTiming": "pre"
+  },
+  {
     "hA": "SEA",
     "id": "2026-12-13_SEA_NYG_NFL_OVER33.5",
     "ml": "-261",
@@ -228049,8 +228110,8 @@
     "betOn": "OVER 33.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 10,
+    "hScore": 38,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -228067,14 +228128,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 333,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797197100000,
     "winProb": 0.6778,
     "lockedAt": 1797177095881,
     "reasoning": "PICK: OVER 33.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted OVER 39.5 to OVER 33.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.8%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797208287298
   },
   {
     "hA": "SF",
@@ -228085,8 +228147,8 @@
     "betOn": "OVER 40.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 12,
+    "hScore": 27,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -228103,14 +228165,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 333,
-    "outcome": "pending",
+    "outcome": "loss",
     "startMs": 1797197100000,
     "winProb": 0.6778,
     "lockedAt": 1797177095629,
     "reasoning": "PICK: OVER 40.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted OVER 46.5 to OVER 40.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.3%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797208287297
   },
   {
     "hA": "STL",
@@ -228317,8 +228380,8 @@
     "betOn": "HOU +3.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 19,
+    "hScore": 22,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -228335,14 +228398,15 @@
     "betType": "SPREAD",
     "decOdds": 1.368,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6862,
     "lockedAt": 1797177092873,
     "reasoning": "PICK: HOU +3.5 \u2014 ADJUSTED LINE (68.6% estimated win prob at this line)\nADJUSTED LINE: moved 6.5 pts from the posted HOU -3.0 to HOU +3.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.0%; the 6.5-pt cushion is priced from the historical margin curve for this market (about 69% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909565
   },
   {
     "hA": "WSH",
@@ -228353,8 +228417,8 @@
     "betOn": "OVER 39.5",
     "sport": "NFL",
     "wager": 0,
-    "aScore": null,
-    "hScore": null,
+    "aScore": 19,
+    "hScore": 22,
     "league": "NFL",
     "source": "manual",
     "altLine": {
@@ -228371,14 +228435,15 @@
     "betType": "OU",
     "decOdds": 1.384,
     "leadMin": 128,
-    "outcome": "pending",
+    "outcome": "win",
     "startMs": 1797184800000,
     "winProb": 0.6778,
     "lockedAt": 1797177093107,
     "reasoning": "PICK: OVER 39.5 \u2014 ADJUSTED LINE (67.8% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted OVER 45.5 to OVER 39.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 50.3%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
     "lockOrigin": "auto",
     "lockTiming": "pre",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797196909565
   },
   {
     "id": "2026-12-14_Atalanta_Genoa_SERIEA_Atalanta+0.5",
@@ -246082,11 +246147,14 @@
     },
     "betType": "PROP",
     "decOdds": 1.4065040650406504,
-    "outcome": "pending",
+    "outcome": "win",
     "winProb": 0.68,
     "lockedAt": 1797177107345,
     "reasoning": "PICK: Andrew Nembhard UNDER PTS 13.5 \u2014 OPTIMAL (66% model hit rate)\nMODEL: projection 11.17 PTS (season average 13.7, last-5 form 6.6, opponent adjustment -2.5) vs the 13.5 line, spread \u03c3 5.6, from an exact normal distribution (not a simulation).\nWHY: Andrew Nembhard averages 13.7 ppg across 20 games this season. Opp DET DRtg 108.9 vs a 114.4 league average computed from every currently-loaded team, a -5% reduction folded into the projection. Game pace 97.9 (-1.5%), IND offense 113.1 vs a 114.4 league average. No head-to-head history vs DET this season or historically is factored in yet \u2014 likelihood is directional (modeled variance assumption), not a market-calibrated probability.\nPRICE: the line is the player's own season average rounded to a half point (about where a book would post it) and the price is derived from the model's probability -- no sportsbook prop line or price is captured, so no edge or EV is claimed.",
-    "priceSource": "estimated"
+    "priceSource": "estimated",
+    "settledAt": 1797208288329,
+    "playerResult": 11,
+    "playerMin": 38
   },
   {
     "hA": "BOS",
@@ -246121,10 +246189,13 @@
     },
     "betType": "PROP",
     "decOdds": 1.4854368932038835,
-    "outcome": "pending",
+    "outcome": "loss",
     "winProb": 0.6727675724742056,
     "lockedAt": 1797177106977,
-    "reasoning": "PICK: Derrick White OVER AST 4.5 \u2014 PREMIUM (67% model hit rate)\nMODEL: projection 5.53 AST (season average 5, last-5 form 6, opponent adjustment +0.5) vs the 4.5 line, spread \u03c3 2.3, from an exact normal distribution (not a simulation).\nWHY: Derrick White averages 5.0 apg across 23 games this season. Opp BKN DRtg 119.1 vs a 114.4 league average computed from every currently-loaded team, a 4% boost folded into the projection. Game pace 96.4 (+1.3%), BOS offense 116.4 vs a 114.4 league average. No head-to-head history vs BKN this season or historically is factored in yet \u2014 likelihood is directional (modeled variance assumption), not a market-calibrated probability.\nPRICE: the line is the player's own season average rounded to a half point (about where a book would post it) and the price is derived from the model's probability -- no sportsbook prop line or price is captured, so no edge or EV is claimed."
+    "reasoning": "PICK: Derrick White OVER AST 4.5 \u2014 PREMIUM (67% model hit rate)\nMODEL: projection 5.53 AST (season average 5, last-5 form 6, opponent adjustment +0.5) vs the 4.5 line, spread \u03c3 2.3, from an exact normal distribution (not a simulation).\nWHY: Derrick White averages 5.0 apg across 23 games this season. Opp BKN DRtg 119.1 vs a 114.4 league average computed from every currently-loaded team, a 4% boost folded into the projection. Game pace 96.4 (+1.3%), BOS offense 116.4 vs a 114.4 league average. No head-to-head history vs BKN this season or historically is factored in yet \u2014 likelihood is directional (modeled variance assumption), not a market-calibrated probability.\nPRICE: the line is the player's own season average rounded to a half point (about where a book would post it) and the price is derived from the model's probability -- no sportsbook prop line or price is captured, so no edge or EV is claimed.",
+    "settledAt": 1797202908033,
+    "playerResult": 4,
+    "playerMin": 36
   },
   {
     "hA": "HOU",
