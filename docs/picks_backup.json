@@ -230176,10 +230176,10 @@
     "ml": "-286",
     "decOdds": 1.35,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331721952,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 4,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: FLA +1.5 \u2014 HIGH PROB (71.0% win prob, EV -4.2% \u00b7 MARKET PRICE -286 (EV at market -4.2%) \u00b7 MARKET-BLENDED: model 72.5% \u00b7 no-vig market 70.3% \u2192 71.0% (alpha 0.70))\nMODEL: Projected 2.8\u20132.7 (total 5.7) (OT/SO in 17% of outcomes) \u2014 underdog covers +1.5 in 72.5% of outcomes (incl. late-game empty-net margin calibration), from an exact Poisson distribution (not a simulation).\nWHY: Best market: FLA +1.5 graded HIGH PROB (71.0%, EV -4.2%). Dog covers +1.5 in 71.0% of sims (proj 2.7\u20132.8). GSAx: +2.0 vs +7.9 (injury adj: BOS: Hampus Lindholm D DAY-TO-DAY, Nikita Zadorov D OUT, David Pastrnak RW OUT, Elias Lindholm C OUT -> scoring -8% | FLA: Matthew Tkachuk LW OUT -> scoring -5%) keeps this within a goal. MC 48% / xGF 50% / hv -0.3pp / ST -1.7pp / SQ +0.4pp \u00b7 ML market blend (alpha 0.75): model 50.6% \u00b7 no-vig market 50.5% \u2192 50.5%; Puck line market blend (alpha 0.70): model 27.5% \u00b7 no-vig market 29.7% \u2192 29.0%; O/U market blend (alpha 0.65): model 35.4% \u00b7 no-vig market 47.3% \u2192 43.0%. Also: UNDER 6.5 (HIGH PROB).",
@@ -230189,7 +230189,8 @@
     "blendAlpha": 0.7,
     "startMs": 1797379200000,
     "leadMin": 791,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797389514985
   },
   {
     "id": "2026-12-15_BUF_CGY_NHL_UNDER7.5",
@@ -230204,10 +230205,10 @@
     "ml": "-354",
     "decOdds": 1.282,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331722157,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 4,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (73.5% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.4%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230225,7 +230226,8 @@
     },
     "startMs": 1797379200000,
     "leadMin": 791,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797391287155
   },
   {
     "id": "2026-12-15_CBJ_CAR_NHL_CARML",
@@ -230240,10 +230242,10 @@
     "ml": "-267",
     "decOdds": 1.375,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331723786,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 8,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: CAR ML \u2014 HIGH PROB (68.7% win prob, EV -5.5% \u00b7 MARKET PRICE -267 (EV at market -5.5%) \u00b7 MARKET-BLENDED: model 66.4% \u00b7 no-vig market 69.4% \u2192 68.7% (alpha 0.75))\nMODEL: Projected 3.6\u20132.2 (total 5.9) (OT/SO in 15% of outcomes), from an exact Poisson distribution (not a simulation).\nWHY: Best market: CAR ML graded HIGH PROB (68.7%, EV -5.5%). GSAx: +11.0 vs +8.0 favors CAR. MC 28% / xGF 43% / hv -5.8pp / ST -7.1pp / SQ -2.9pp \u00b7 ML market blend (alpha 0.75): model 33.6% \u00b7 no-vig market 30.6% \u2192 31.3%; Puck line market blend (alpha 0.70): model 51.9% \u00b7 no-vig market 47.6% \u2192 48.9%; O/U market blend (alpha 0.65): model 38.1% \u00b7 no-vig market 45.6% \u2192 42.9%. Also: UNDER 6.5 (HIGH PROB).",
@@ -230253,7 +230255,8 @@
     "blendAlpha": 0.75,
     "startMs": 1797379200000,
     "leadMin": 791,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797389514988
   },
   {
     "id": "2026-12-15_CLE_SA_NBA_OVER217.5",
@@ -230268,10 +230271,10 @@
     "ml": "-251",
     "decOdds": 1.399,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331718292,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 113,
+    "aScore": 117,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 217.5 \u2014 ADJUSTED LINE (67.0% estimated win prob at this line)\nADJUSTED LINE: moved 8 pts from the posted OVER 225.5 to OVER 217.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 51.7%; the 8-pt cushion is priced from the historical margin curve for this market (about 67% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -230289,7 +230292,8 @@
     },
     "startMs": 1797382800000,
     "leadMin": 851,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797393109578
   },
   {
     "id": "2026-12-15_CLE_SA_NBA_SA+1.5",
@@ -230304,10 +230308,10 @@
     "ml": "-266",
     "decOdds": 1.376,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331717786,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 113,
+    "aScore": 117,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: SA +1.5 \u2014 ADJUSTED LINE (68.2% estimated win prob at this line)\nADJUSTED LINE: moved 6 pts from the posted SA -4.5 to SA +1.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 57.9%; the 6-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230325,7 +230329,8 @@
     },
     "startMs": 1797382800000,
     "leadMin": 851,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797393109579
   },
   {
     "id": "2026-12-15_DAL_WSH_NHL_UNDER7.5",
@@ -230404,10 +230409,10 @@
     "ml": "-294",
     "decOdds": 1.34,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1797331723967,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 3,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: LAK +1.5 \u2014 HIGH PROB (69.4% win prob, EV -7.0% \u00b7 MARKET PRICE -294 (EV at market -7.0%) \u00b7 MARKET-BLENDED: model 68.4% \u00b7 no-vig market 69.8% \u2192 69.4% (alpha 0.70))\nMODEL: Projected 3.0\u20133.1 (total 6.1) (OT/SO in 17% of outcomes) \u2014 underdog covers +1.5 in 68.4% of outcomes (incl. late-game empty-net margin calibration), from an exact Poisson distribution (not a simulation).\nWHY: Best market: LAK +1.5 graded HIGH PROB (69.4%, EV -7.0%). Dog covers +1.5 in 69.4% of sims (proj 3.1\u20133.0). GSAx: -8.6 vs -7.0 (injury adj: DET: John Gibson G DAY-TO-DAY -> goalie rating set to league average | LAK: Quinton Byfield RW DAY-TO-DAY -> scoring -0.5%) keeps this within a goal. MC 52% / xGF 50% / hv -5.0pp / ST -2.4pp / SQ -1.0pp \u00b7 ML market blend (alpha 0.75): model 51.1% \u00b7 no-vig market 50.9% \u2192 51.0%; Puck line market blend (alpha 0.70): model 31.6% \u00b7 no-vig market 30.2% \u2192 30.6%; O/U market blend (alpha 0.65): model 56.0% \u00b7 no-vig market 54.4% \u2192 55.0%.",
@@ -230417,7 +230422,8 @@
     "blendAlpha": 0.7,
     "startMs": 1797381000000,
     "leadMin": 821,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797391287157
   },
   {
     "id": "2026-12-15_DET_LAK_NHL_OVER4.5",
@@ -230432,10 +230438,10 @@
     "ml": "-381",
     "decOdds": 1.262,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1797331724362,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 3,
+    "aScore": 0,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (74.7% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 55.0%; the 1-goal cushion is priced from the historical margin curve for this market (about 75% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230453,7 +230459,8 @@
     },
     "startMs": 1797381000000,
     "leadMin": 821,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797391287157
   },
   {
     "id": "2026-12-15_KooKoo_KalPa_LIIGA_UNDER6.5",
@@ -230505,10 +230512,10 @@
     "ml": "-363",
     "decOdds": 1.275,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331725515,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 3,
+    "aScore": 2,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: OVER 4.5 \u2014 ADJUSTED LINE (73.9% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted OVER 5.5 to OVER 4.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 53.3%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230526,7 +230533,8 @@
     },
     "startMs": 1797382800000,
     "leadMin": 851,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797393109846
   },
   {
     "id": "2026-12-15_NJD_NYR_NHL_NJDML",
@@ -230541,10 +230549,10 @@
     "ml": "-235",
     "decOdds": 1.425,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1797331722581,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: NJD ML \u2014 HIGH PROB (66.6% win prob, EV -5.2% \u00b7 MARKET PRICE -235 (EV at market -5.2%) \u00b7 MARKET-BLENDED: model 65.0% \u00b7 no-vig market 67.0% \u2192 66.6% (alpha 0.75))\nMODEL: Projected 2.6\u20133.6 (total 6.2) (OT/SO in 15% of outcomes), from an exact Poisson distribution (not a simulation).\nWHY: Best market: NJD ML graded HIGH PROB (66.6%, EV -5.2%). GSAx: +6.1 vs +3.4 (injury adj: NJD: Evan Rodrigues C DAY-TO-DAY, Brett Pesce D OUT, Jesper Bratt LW OUT -> scoring -2.9% | NYR: Pavel Dorofeyev RW OUT, Gabe Perreault RW OUT, Oliver Bjorkstrand RW OUT -> scoring -4.7%) favors NJD. MC 65% / xGF 52% / hv +3.2pp / ST -5.9pp / SQ -0.4pp \u00b7 ML market blend (alpha 0.75): model 65.0% \u00b7 no-vig market 67.1% \u2192 66.6%; Puck line market blend (alpha 0.70): model 45.8% \u00b7 no-vig market 46.4% \u2192 46.2%; O/U market blend (alpha 0.65): model 44.5% \u00b7 no-vig market 49.6% \u2192 47.8%.",
@@ -230554,7 +230562,8 @@
     "blendAlpha": 0.75,
     "startMs": 1797379200000,
     "leadMin": 791,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797389514987
   },
   {
     "id": "2026-12-15_NJD_NYR_NHL_UNDER7.5",
@@ -230569,10 +230578,10 @@
     "ml": "-353",
     "decOdds": 1.284,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331722793,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 3,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (73.4% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.2%; the 1-goal cushion is priced from the historical margin curve for this market (about 73% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230590,7 +230599,8 @@
     },
     "startMs": 1797379200000,
     "leadMin": 791,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797389514987
   },
   {
     "id": "2026-12-15_NSH_SEA_NHL_NSHML",
@@ -230605,10 +230615,10 @@
     "ml": "-222",
     "decOdds": 1.45,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1797331724943,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 8,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: NSH ML \u2014 HIGH PROB (68.4% win prob, EV -0.8% \u00b7 MARKET PRICE -222 (EV at market -0.8%) \u00b7 MARKET-BLENDED: model 75.4% \u00b7 no-vig market 65.9% \u2192 68.4% (alpha 0.75))\nMODEL: Projected 2.2\u20134.1 (total 6.4) (OT/SO in 12% of outcomes), from an exact Poisson distribution (not a simulation).\nWHY: Best market: NSH ML graded HIGH PROB (68.4%, EV -0.8%). GSAx: +9.2 vs -5.5 (injury adj: SEA: Mackie Samoskevich RW OUT, Berkly Catton C OUT, Jared McCann LW OUT -> scoring -6.5%) favors NSH. MC 77% / xGF 52% / hv +5.4pp / ST +11.1pp / SQ +1.3pp \u00b7 ML market blend (alpha 0.75): model 75.4% \u00b7 no-vig market 65.9% \u2192 68.4%; Puck line market blend (alpha 0.70): model 59.8% \u00b7 no-vig market 43.7% \u2192 48.5%; O/U market blend (alpha 0.65): model 46.1% \u00b7 no-vig market 48.2% \u2192 47.5%.",
@@ -230618,7 +230628,8 @@
     "blendAlpha": 0.75,
     "startMs": 1797382800000,
     "leadMin": 851,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797393109845
   },
   {
     "id": "2026-12-15_NSH_SEA_NHL_UNDER7.5",
@@ -230633,10 +230644,10 @@
     "ml": "-356",
     "decOdds": 1.281,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1797331725123,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 2,
+    "aScore": 8,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (73.6% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.5%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230654,7 +230665,8 @@
     },
     "startMs": 1797382800000,
     "leadMin": 851,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797393109845
   },
   {
     "id": "2026-12-15_PIT_TBL_NHL_PIT+1.5",
@@ -230669,10 +230681,10 @@
     "ml": "-235",
     "decOdds": 1.425,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331723196,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 6,
+    "aScore": 2,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: PIT +1.5 \u2014 HIGH PROB (65.6% win prob, EV -6.5% \u00b7 MARKET PRICE -235 (EV at market -6.5%) \u00b7 MARKET-BLENDED: model 62.2% \u00b7 no-vig market 67.0% \u2192 65.6% (alpha 0.70))\nMODEL: Projected 3.4\u20132.9 (total 6.3) (OT/SO in 16% of outcomes) \u2014 underdog covers +1.5 in 76.1% of outcomes (incl. late-game empty-net margin calibration), from an exact Poisson distribution (not a simulation).\nWHY: Best market: PIT +1.5 graded HIGH PROB (65.6%, EV -6.5%). Dog covers +1.5 in 65.6% of sims (proj 2.9\u20133.4). GSAx: +5.3 vs -5.1 (injury adj: PIT: Egor Chinakhov RW OUT -> scoring -1.2% | TBL: Nikita Kucherov RW DAY-TO-DAY, Anthony Cirelli C DAY-TO-DAY, Brandon Hagel LW OUT, Pontus Holmberg RW OUT -> scoring -6.7%) keeps this within a goal. MC 42% / xGF 49% / hv -0.4pp / ST -0.3pp / SQ -0.8pp \u00b7 ML market blend (alpha 0.75): model 45.7% \u00b7 no-vig market 45.6% \u2192 45.6%; Puck line market blend (alpha 0.70): model 37.8% \u00b7 no-vig market 32.9% \u2192 34.4%; O/U market blend (alpha 0.65): model 45.7% \u00b7 no-vig market 46.1% \u2192 46.0%.",
@@ -230682,7 +230694,8 @@
     "blendAlpha": 0.7,
     "startMs": 1797379200000,
     "leadMin": 791,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797391287157
   },
   {
     "id": "2026-12-15_PIT_TBL_NHL_UNDER7.5",
@@ -230697,10 +230710,10 @@
     "ml": "-372",
     "decOdds": 1.269,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "loss",
     "lockedAt": 1797331723398,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 6,
+    "aScore": 2,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (74.3% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 54.0%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230718,7 +230731,8 @@
     },
     "startMs": 1797379200000,
     "leadMin": 791,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797391287157
   },
   {
     "id": "2026-12-15_POR_DEN_NBA_POR+7.5",
@@ -230803,10 +230817,10 @@
     "ml": "-356",
     "decOdds": 1.281,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797331724557,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 1,
+    "aScore": 2,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 7.5 \u2014 ADJUSTED LINE (73.6% estimated win prob at this line)\nADJUSTED LINE: moved 1 goal from the posted UNDER 6.5 to UNDER 7.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 52.6%; the 1-goal cushion is priced from the historical margin curve for this market (about 74% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230824,7 +230838,8 @@
     },
     "startMs": 1797382800000,
     "leadMin": 851,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797393109844
   },
   {
     "id": "2026-12-15_TLSA_KENN_CFB_KENN+13.5",
@@ -230839,10 +230854,10 @@
     "ml": "-268",
     "decOdds": 1.373,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797240247714,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 29,
+    "aScore": 23,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: KENN +13.5 \u2014 ADJUSTED LINE (68.4% estimated win prob at this line)\nADJUSTED LINE: moved 7.5 pts from the posted KENN +6.0 to KENN +13.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 40.9%; the 7.5-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED LINE OF THE GAME: the highest-probability adjusted option among the total and spread, either side (the option marked with the magenta border on the card).",
@@ -230860,7 +230875,8 @@
     },
     "startMs": 1797373800000,
     "leadMin": 2226,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797387679047
   },
   {
     "id": "2026-12-15_TLSA_KENN_CFB_UNDER60.5",
@@ -230875,10 +230891,10 @@
     "ml": "-268",
     "decOdds": 1.374,
     "wager": 0,
-    "outcome": "pending",
+    "outcome": "win",
     "lockedAt": 1797240248254,
-    "hScore": null,
-    "aScore": null,
+    "hScore": 29,
+    "aScore": 23,
     "source": "manual",
     "lockOrigin": "auto",
     "reasoning": "PICK: UNDER 60.5 \u2014 ADJUSTED LINE (68.3% estimated win prob at this line)\nADJUSTED LINE: moved 7 pts from the posted UNDER 53.5 to UNDER 60.5 for a safer cover. The price is an estimate (fair price + vig), not a bookmaker quote, so no edge or EV is claimed.\nWHY: at the posted line the model rated this side 48.9%; the 7-pt cushion is priced from the historical margin curve for this market (about 68% to cover).\nBEST ADJUSTED TOTAL OF THE GAME: the highest-probability adjusted total, either side, locked alongside the game's best adjusted line (a spread).",
@@ -230896,7 +230912,8 @@
     },
     "startMs": 1797373800000,
     "leadMin": 2226,
-    "lockTiming": "pre"
+    "lockTiming": "pre",
+    "settledAt": 1797387679048
   },
   {
     "id": "2026-12-15_UNT_BUFF_CFB_BUFF+18.5",
